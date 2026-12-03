@@ -42,10 +42,10 @@ alertmanager_storage:
 
 server:
   http_listen_port: 9009
-  log_level: info
+  log_level: error
 
 limits:
   ingestion_rate: 100000
   ingestion_burst_size: 200000
   max_global_series_per_user: 1000000
-  compactor_blocks_retention_period: 180d
+  compactor_blocks_retention_period: 30d
